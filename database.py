@@ -3,7 +3,7 @@ from sqlalchemy.orm import sessionmaker
 from sqlalchemy.ext.declarative import declarative_base
 
 
-SQLALCHEMY_DATABASE_URL = 'postgresql://postgres.irvljknvxgynssxtixvz:md01kayes01@aws-0-ap-northeast-1.pooler.supabase.com:5432/postgres'
+SQLALCHEMY_DATABASE_URL = 'postgresql+psycopg2://postgres.irvljknvxgynssxtixvz:md01kayes01@aws-0-ap-northeast-1.pooler.supabase.com:5432/postgres'
 
 engine = create_engine(SQLALCHEMY_DATABASE_URL)
 
